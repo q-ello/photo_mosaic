@@ -1,3 +1,4 @@
+import random
 from PIL import Image
 import json
 import os
@@ -50,7 +51,10 @@ def main():
                 # colors_in_hex.add(f"#{pixel_color[0]:02x}{pixel_color[1]:02x}{pixel_color[2]:02x}")
                 raise ValueError(f"Color {pixel_color} at position ({x}, {y}) not found in mapping.")
             
-            photo_path = mapping[pixel_color]
+            if isinstance(mapping[pixel_color], list):
+                photo_path = random.choice(mapping[pixel_color])
+            else:
+                photo_path = mapping[pixel_color]
             
             if photo_path not in tile_cache:
                 tile_cache[photo_path] = prepare_tile(photo_path, TILE_SIZE)

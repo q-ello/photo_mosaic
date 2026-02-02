@@ -1,7 +1,7 @@
 {
-  "#f26af6": "photos/IMG_0692.png",
-  "#5c2459": "photos/IMG_0693.png",
-  "#2b1c4f": "photos/IMG_0694.png",
+  "#f26af6": ["photos/IMG_0692.png", "photos/IMG_0714.png"],
+  "#5c2459": ["photos/IMG_0693.png", "photos/IMG_0715.png"],
+  "#2b1c4f": ["photos/IMG_0694.png", "photos/IMG_0723.png"],
   "#f23083": "photos/IMG_0695.png",
   "#535c91": "photos/IMG_0696.png",
   "#5057c1": "photos/IMG_0697.png",
@@ -15,7 +15,7 @@
   "#5082cf": "photos/IMG_0705.png",
   "#f230e7": "photos/IMG_0706.png",
   "#f2e2ff": "photos/IMG_0709.png",
-  "#ffffff": "photos/IMG_0710.png",
+  "#ffffff": ["photos/IMG_0710.png", "photos/IMG_0724.png"],
   "#5b6ee1": "photos/IMG_0711.png",
   "#c69ad7": "photos/IMG_0712.png",
   "#a1aefb": "photos/IMG_0713.png"
